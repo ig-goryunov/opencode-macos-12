@@ -1,0 +1,12 @@
+{
+  "release": {
+    "version": "158.0.7.76",
+    "targets": {
+      "macos-x64": {
+        "url": "https://github.com/ig-goryunov/opencode-macos-12/releases/download/v2.6.7-macos12/OpenCode-Browser-Engine-158.0.7.76-macos-x64.tar.zst",
+        "size": 123830830,
+        "sha256": "150be7df0129cf9c7164c6f3d8207e6b3e2223d223313e74257b0ea0d48783b1"
+      }
+    }
+  }
+}
