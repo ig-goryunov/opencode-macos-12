@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "app": "opencode",
+  "artifact": "desktop-rune",
+  "channel": "stable",
+  "sequence": 1,
+  "release": {
+    "version": "2.6.7",
+    "rollout_percent": 100,
+    "required": false,
+    "notes": "Rune 2.6.7 for macOS 12 (fork build, browser fix, fork update feed)",
+    "targets": {
+      "macos-x64-zst": {
+        "url": "https://github.com/ig-goryunov/opencode-macos-12/releases/download/v2.6.7-macos12/opencode-desktop-mac-x64.tar.zst",
+        "size": 151318031,
+        "sha256": "5a05ddcd6fbfabecb023c8068ff0301f29ab4ad0312d2fa253042099932861a3"
+      }
+    }
+  }
+}
